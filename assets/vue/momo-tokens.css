@@ -1,0 +1,12 @@
+:root {
+  --momo-peach: #FF6F6B;
+  --momo-apricot: #FFB36B;
+  --momo-plum: #2B1B3D;
+  --momo-cream: #FFF6EF;
+  --momo-blush: #FFD9CC;
+  --momo-leaf: #45B787;
+  --momo-bubble-in: #432E5C;
+  --momo-gradient: linear-gradient(135deg, #FFB36B, #FF6F6B);
+  --momo-radius-bubble: 28px;
+  --momo-font: "Poppins", system-ui, sans-serif;
+}
