@@ -1,0 +1,31 @@
+{
+  "$schema": "../momo-engine/docs/contracts/momo.package.schema.json",
+  "id": "momo-brand",
+  "name": "Momo Brand",
+  "version": "0.1.0",
+  "kind": "assets",
+  "owner": "momo-systems",
+  "requires": {},
+  "optionalRequires": [],
+  "rust": null,
+  "ui": null,
+  "assets": {
+    "path": "assets"
+  },
+  "contributes": {
+    "modules": [],
+    "panes": [],
+    "extensions": []
+  },
+  "public": null,
+  "content": null,
+  "website": null,
+  "skills": null,
+  "docs": null,
+  "registry": null,
+  "standalone": false,
+  "build": {
+    "test": null,
+    "lint": null
+  }
+}
