@@ -1,0 +1,8 @@
+Momo Yellow #FFC21A
+Gold #E0A100
+Light Yellow #FFE9A3
+White #FFFFFF
+Charcoal #161616
+
+Typeface: Nunito (Google Fonts) - ExtraBold headlines, Bold labels, Regular body
+The cube keeps its own colors and sits on charcoal.
